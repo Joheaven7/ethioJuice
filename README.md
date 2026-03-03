@@ -34,4 +34,4 @@ A beautiful, responsive React application for ordering fresh Ethiopian juices.
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/YOUR_USERNAME/ethiojuice.git
+   git clone https://github.com/Joheaven7/ethiojuice.git
